@@ -134,6 +134,28 @@ header a[href="#manage"]{background:#fbe0e5;color:#7c2849;border-color:#d78fa6}
 .pad.landing button.on{font-weight:800}
 .pad .circle{flex-shrink:0}
 .pad .bar>span:empty{flex-shrink:0}
+.pad .quick{width:100%;background:#e4f6ef;border-color:#b9e0d0;color:#156350;margin:7px 0;gap:6px;padding:10px}
+.quick .title{flex:1;min-width:0;white-space:nowrap;text-align:left;overflow:hidden;text-overflow:ellipsis}
+.pad .tag.unpaid{background:#ffe8df;color:#a23c25}
+.pad .tag.good{background:#d6f5e9;color:#136753}
+.pad .tag.waiting{background:#f4f0e8;color:#785221}
+.pad .tag{white-space:nowrap}
+.pad .person{background:#fff;border:1px solid var(--line);border-radius:17px;padding:9px 12px 2px;margin:9px 0}
+.person .middle:first-child{min-width:0;overflow-wrap:anywhere}
+.person .middle:last-child{flex-shrink:0}
+.pad .record{min-height:38px;padding:6px 10px;font-size:13px;background:var(--paper)}
+.pad .historyLinks{display:flex;gap:5px;justify-content:space-between;margin-top:5px;border-top:1px dashed var(--line)}
+.pad .historyBtn{border:0;color:#43635a;background:transparent;min-height:41px;padding:5px 0;gap:1px;font-size:13px}
+.pad .historyBtn.overdue{color:#ae3822}
+.pad .hint{margin:0}
+.pad .pickPay{border:none;padding:0;margin:10px 0}
+.pad .pickPay legend{font-size:14px;font-weight:700}
+.pad .pickPay label{display:flex;align-items:center;justify-content:center;gap:6px;margin:5px 0;cursor:pointer;border:1px solid var(--line);border-radius:14px;min-height:48px;background:white}
+.pad .pickPay input{width:16px;height:16px;accent-color:var(--ac);margin:0}
+.pad .pickPay label:has(:checked){background:var(--t);border-color:var(--line2);color:var(--ac)}
+.pad .plan{display:flex;align-items:center;justify-content:space-evenly;background:white;color:var(--ac);padding:10px 3px;border-radius:14px;text-align:center}
+.pad details summary{cursor:pointer;font-weight:700;color:var(--ac);padding:12px 0 3px}
+.pad .box .card{padding:10px 6px}
 </style><body><header><strong>복주머니 · 2단계 화면 둘러보기</strong><p>예시로 연습하는 화면입니다. 실제 영수증과 음성을 받지 않아요.<br>연습용 삭제 표시는 시안 초기화로 되돌릴 수 있어요.</p><nav><a href="#my">내 장부</a><a href="#our">우리 장부</a><a href="#manage">관리</a><a href="#invite">부부 초대</a><a href="#our-mac">맥</a><a href="#reset">시안 초기화</a></nav></header><section id="my" class=""><h2>내 장부</h2><nav><a href="#my-ledger">거래 내역</a><a href="#my-mobile">소액결제</a><a href="#my-portfolio">저축·투자</a><a href="#my-refund">취소 연결</a><a href="#my-list">입출금 알림</a><a href="#my-cats">분류 관리</a><a href="#my-plans">고정 지출</a></nav><div class="phone home" role="group" aria-label="내 장부" style="aspect-ratio:376/890;background-size:223.93617021276597% 110.56179775280899%;background-position:6.866952789699571% 71.27659574468085%"><a aria-label="내 장부" href="#my" style="left:4.25531914893617%;top:8.98876404494382%;width:45.744680851063826%;height:6.067415730337078%"></a><a aria-label="우리 장부" href="#our" style="left:50%;top:8.98876404494382%;width:45.744680851063826%;height:6.067415730337078%"></a><a aria-label="문자 정보 입력하기" href="#my-list" style="left:4.25531914893617%;top:15.730337078651685%;width:91.48936170212765%;height:5.393258426966292%"></a><a aria-label="첫 기록 수정" href="#my-edit" style="left:4.25531914893617%;top:67.75280898876404%;width:91.48936170212765%;height:6.292134831460674%"></a><a aria-label="기록 추가" href="#my-add" style="left:39.62765957446808%;top:88.08988764044943%;width:20.74468085106383%;height:8.089887640449438%"></a></div></section><section id="my-paste" class=""><h2>내 장부 · 문자 붙여넣기</h2><nav><a href="#my-manual">문자 분석하기</a><a href="#my-capture">캡처로 입력</a><a href="#my-list">목록으로</a></nav><div class="phone my-manual" role="group" aria-label="내 장부 · 문자 붙여넣기" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:3.65296803652968% 71.27659574468085%"><a aria-label="돌아가기" href="#my-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="문자 분석하기" href="#my-manual" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-capture" class=""><h2>내 장부 · 캡처 붙여넣기</h2><nav><a href="#my-manual">캡처에서 글자 읽기</a><a href="#my-paste">문자로 입력</a><a href="#my-list">목록으로</a></nav><div class="phone my-manual" role="group" aria-label="내 장부 · 캡처 붙여넣기" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:50.456621004566216% 71.27659574468085%"><a aria-label="돌아가기" href="#my-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="캡처에서 글자 읽기" href="#my-manual" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-manual" class=""><h2>내 장부 · 직접 입력한 내용 확인</h2><nav><a href="#my-done0">등록하기</a><a href="#my-list">목록으로</a></nav><div class="phone my-manual" role="group" aria-label="내 장부 · 직접 입력한 내용 확인" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:97.26027397260275% 71.27659574468085%"><a aria-label="돌아가기" href="#my-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="등록하기" href="#my-done0" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-review" class=""><h2>내 장부 · 결제 확인</h2><nav><a href="#my-list">목록으로</a><a href="#my-done0">등록하기</a></nav><div class="phone my-sms" role="group" aria-label="내 장부 · 결제 확인" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:50.456621004566216% 71.27659574468085%"><a aria-label="돌아가기" href="#my-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="등록하기" href="#my-done0" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-done0" class=""><h2>내 장부 · 등록 후 예시</h2><nav><a href="#my-list">다른 문자</a><a href="#my">첫 화면으로</a></nav><div class="phone my-sms" role="group" aria-label="내 장부 · 등록 후 예시" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:97.26027397260275% 71.27659574468085%"><a aria-label="돌아가기" href="#my" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="문자 목록" href="#my-list" style="left:11.702127659574469%;top:77.75119617224881%;width:76.59574468085107%;height:8.373205741626794%"></a><a aria-label="장부 보기" href="#my" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-earn" class=""><h2>내 장부 · 입금 확인</h2><nav><a href="#my-list">목록으로</a><a href="#my-done1">등록하기</a></nav><div class="phone my-income" role="group" aria-label="내 장부 · 입금 확인" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:3.65296803652968% 71.27659574468085%"><a aria-label="돌아가기" href="#my-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="등록하기" href="#my-done1" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-done1" class=""><h2>내 장부 · 등록 후 예시</h2><nav><a href="#my-list">다른 문자</a><a href="#my">첫 화면으로</a></nav><div class="phone my-income" role="group" aria-label="내 장부 · 등록 후 예시" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:50.456621004566216% 71.27659574468085%"><a aria-label="돌아가기" href="#my" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="문자 목록" href="#my-list" style="left:11.702127659574469%;top:77.75119617224881%;width:76.59574468085107%;height:8.373205741626794%"></a><a aria-label="장부 보기" href="#my" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-add" class=""><h2>내 장부 · 새 기록</h2><nav><a href="#my">첫 화면으로</a><a href="#my-edit">수정 예시</a></nav><div class="phone personal" role="group" aria-label="내 장부 · 새 기록" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:3.65296803652968% 71.27659574468085%"><a aria-label="돌아가기" href="#my" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="첫 화면으로" href="#my" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-edit" class=""><h2>내 장부 · 수정</h2><nav><a href="#my-delete">삭제 확인</a><a href="#my">첫 화면으로</a></nav><div class="phone personal" role="group" aria-label="내 장부 · 수정" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:50.456621004566216% 71.27659574468085%"><a aria-label="돌아가기" href="#my" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="삭제 확인" href="#my-delete" style="left:16.22340425531915%;top:78.94736842105263%;width:67.5531914893617%;height:7.177033492822966%"></a><a aria-label="첫 화면으로" href="#my" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-delete" class=""><h2>내 장부 · 삭제 확인</h2><nav><a href="#my-edit">취소</a><a href="#my">첫 화면으로</a></nav><div class="phone personal" role="group" aria-label="내 장부 · 삭제 확인" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:97.26027397260275% 71.27659574468085%"><a aria-label="돌아가기" href="#my-edit" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="취소" href="#my-edit" style="left:9.840425531914894%;top:75.11961722488039%;width:80.85106382978722%;height:8.851674641148326%"></a><a aria-label="첫 화면으로" href="#my" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="my-mac" class="wide"><h2>맥 · 내 장부</h2><nav><a href="#my-ledger">거래 내역</a><a href="#my-mobile">소액결제</a><a href="#my-portfolio">저축·투자</a><a href="#my-refund">취소 연결</a><a href="#my-list">입출금 알림</a><a href="#my-cats">분류 관리</a><a href="#my-plans">고정 지출</a><a href="#my-mac">맥 내 장부</a><a href="#our-ledger">거래 내역</a><a href="#our-mobile">소액결제</a><a href="#our-portfolio">저축·투자</a><a href="#our-refund">취소 연결</a><a href="#our-list">입출금 알림</a><a href="#our-cats">분류 관리</a><a href="#our-plans">고정 지출</a><a href="#our-mac">맥 우리 장부</a><a href="#my-paste">문자 붙여넣기</a><a href="#my-capture">캡처 붙여넣기</a></nav><div class="phone my-mac" role="group" aria-label="맥 · 내 장부" style="aspect-ratio:1240/814;background-size:100% 100%;background-position:0% 0%"><a style="position:absolute;left:24%;top:60%;height:7.6%;width:42%" aria-label="거래 상세 1" href="#my-first"></a><a style="position:absolute;left:24%;top:67.6%;height:7.6%;width:42%" aria-label="거래 상세 2" href="#my-second"></a><a style="position:absolute;left:24%;top:75.2%;height:7.6%;width:42%" aria-label="거래 상세 3" href="#my-third"></a><a aria-label="내 장부" href="#my-mac" style="left:3.870967741935484%;top:17.56756756756757%;width:13.870967741935484%;height:5.896805896805897%"></a><a aria-label="우리 장부" href="#our-mac" style="left:3.870967741935484%;top:24.447174447174447%;width:13.870967741935484%;height:5.896805896805897%"></a><a aria-label="문자 붙여넣기" href="#my-paste" style="left:65.80645161290323%;top:8.230958230958231%;width:15.32258064516129%;height:5.896805896805897%"></a><a aria-label="내역 추가" href="#my-add" style="left:82.33870967741936%;top:8.230958230958231%;width:12.016129032258064%;height:5.896805896805897%"></a><a aria-label="함께 쓰기" href="#invite" style="left:3.870967741935484%;top:65.1105651105651%;width:14.032258064516128%;height:6.388206388206388%"></a></div></section><section id="our" class=""><h2>우리 장부</h2><nav><a href="#our-ledger">거래 내역</a><a href="#our-mobile">소액결제</a><a href="#our-portfolio">저축·투자</a><a href="#our-refund">취소 연결</a><a href="#our-list">입출금 알림</a><a href="#our-cats">분류 관리</a><a href="#our-plans">고정 지출</a></nav><div class="phone home" role="group" aria-label="우리 장부" style="aspect-ratio:376/890;background-size:223.93617021276597% 110.56179775280899%;background-position:94.84978540772532% 71.27659574468085%"><a aria-label="내 장부" href="#my" style="left:4.25531914893617%;top:8.98876404494382%;width:45.744680851063826%;height:6.067415730337078%"></a><a aria-label="우리 장부" href="#our" style="left:50%;top:8.98876404494382%;width:45.744680851063826%;height:6.067415730337078%"></a><a aria-label="문자 정보 입력하기" href="#our-list" style="left:4.25531914893617%;top:15.730337078651685%;width:91.48936170212765%;height:5.393258426966292%"></a><a aria-label="첫 기록 수정" href="#our-edit" style="left:4.25531914893617%;top:67.75280898876404%;width:91.48936170212765%;height:6.292134831460674%"></a><a aria-label="기록 추가" href="#our-add" style="left:39.62765957446808%;top:88.08988764044943%;width:20.74468085106383%;height:8.089887640449438%"></a></div></section><section id="our-paste" class=""><h2>우리 장부 · 문자 붙여넣기</h2><nav><a href="#our-manual">문자 분석하기</a><a href="#our-capture">캡처로 입력</a><a href="#our-list">목록으로</a></nav><div class="phone our-manual" role="group" aria-label="우리 장부 · 문자 붙여넣기" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:3.65296803652968% 71.27659574468085%"><a aria-label="돌아가기" href="#our-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="문자 분석하기" href="#our-manual" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-capture" class=""><h2>우리 장부 · 캡처 붙여넣기</h2><nav><a href="#our-manual">캡처에서 글자 읽기</a><a href="#our-paste">문자로 입력</a><a href="#our-list">목록으로</a></nav><div class="phone our-manual" role="group" aria-label="우리 장부 · 캡처 붙여넣기" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:50.456621004566216% 71.27659574468085%"><a aria-label="돌아가기" href="#our-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="캡처에서 글자 읽기" href="#our-manual" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-manual" class=""><h2>우리 장부 · 직접 입력한 내용 확인</h2><nav><a href="#our-done0">등록하기</a><a href="#our-list">목록으로</a></nav><div class="phone our-manual" role="group" aria-label="우리 장부 · 직접 입력한 내용 확인" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:97.26027397260275% 71.27659574468085%"><a aria-label="돌아가기" href="#our-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="등록하기" href="#our-done0" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-review" class=""><h2>우리 장부 · 결제 확인</h2><nav><a href="#our-list">목록으로</a><a href="#our-done0">등록하기</a></nav><div class="phone our-sms" role="group" aria-label="우리 장부 · 결제 확인" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:50.456621004566216% 71.27659574468085%"><a aria-label="돌아가기" href="#our-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="등록하기" href="#our-done0" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-done0" class=""><h2>우리 장부 · 등록 후 예시</h2><nav><a href="#our-list">다른 문자</a><a href="#our">첫 화면으로</a></nav><div class="phone our-sms" role="group" aria-label="우리 장부 · 등록 후 예시" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:97.26027397260275% 71.27659574468085%"><a aria-label="돌아가기" href="#our" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="문자 목록" href="#our-list" style="left:11.702127659574469%;top:77.75119617224881%;width:76.59574468085107%;height:8.373205741626794%"></a><a aria-label="장부 보기" href="#our" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-earn" class=""><h2>우리 장부 · 입금 확인</h2><nav><a href="#our-list">목록으로</a><a href="#our-done1">등록하기</a></nav><div class="phone our-income" role="group" aria-label="우리 장부 · 입금 확인" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:3.65296803652968% 71.27659574468085%"><a aria-label="돌아가기" href="#our-list" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="등록하기" href="#our-done1" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-done1" class=""><h2>우리 장부 · 등록 후 예시</h2><nav><a href="#our-list">다른 문자</a><a href="#our">첫 화면으로</a></nav><div class="phone our-income" role="group" aria-label="우리 장부 · 등록 후 예시" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:50.456621004566216% 71.27659574468085%"><a aria-label="돌아가기" href="#our" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="문자 목록" href="#our-list" style="left:11.702127659574469%;top:77.75119617224881%;width:76.59574468085107%;height:8.373205741626794%"></a><a aria-label="장부 보기" href="#our" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-add" class=""><h2>우리 장부 · 새 기록</h2><nav><a href="#our">첫 화면으로</a><a href="#our-edit">수정 예시</a></nav><div class="phone shared" role="group" aria-label="우리 장부 · 새 기록" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:3.65296803652968% 71.27659574468085%"><a aria-label="돌아가기" href="#our" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="첫 화면으로" href="#our" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-edit" class=""><h2>우리 장부 · 수정</h2><nav><a href="#our-delete">삭제 확인</a><a href="#our">첫 화면으로</a></nav><div class="phone shared" role="group" aria-label="우리 장부 · 수정" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:50.456621004566216% 71.27659574468085%"><a aria-label="돌아가기" href="#our" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="삭제 확인" href="#our-delete" style="left:16.22340425531915%;top:78.94736842105263%;width:67.5531914893617%;height:7.177033492822966%"></a><a aria-label="첫 화면으로" href="#our" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-delete" class=""><h2>우리 장부 · 삭제 확인</h2><nav><a href="#our-edit">취소</a><a href="#our">첫 화면으로</a></nav><div class="phone shared" role="group" aria-label="우리 장부 · 삭제 확인" style="aspect-ratio:376/836;background-size:332.97872340425533% 111.24401913875599%;background-position:97.26027397260275% 71.27659574468085%"><a aria-label="돌아가기" href="#our-edit" style="left:0%;top:3.4688995215311005%;width:17.819148936170212%;height:6.698564593301436%"></a><a aria-label="취소" href="#our-edit" style="left:9.840425531914894%;top:75.11961722488039%;width:80.85106382978722%;height:8.851674641148326%"></a><a aria-label="첫 화면으로" href="#our" style="left:4.787234042553192%;top:87.4401913875598%;width:90.42553191489363%;height:7.4162679425837315%"></a></div></section><section id="our-mac" class="wide"><h2>맥 · 우리 장부</h2><nav><a href="#my-mac">맥 내 장부</a><a href="#our-mac">맥 우리 장부</a><a href="#our-paste">문자 붙여넣기</a><a href="#our-capture">캡처 붙여넣기</a></nav><div class="phone our-mac" role="group" aria-label="맥 · 우리 장부" style="aspect-ratio:1240/814;background-size:100% 100%;background-position:0% 0%"><a style="position:absolute;left:24%;top:60%;height:7.6%;width:42%" aria-label="거래 상세 1" href="#our-first"></a><a style="position:absolute;left:24%;top:67.6%;height:7.6%;width:42%" aria-label="거래 상세 2" href="#our-second"></a><a style="position:absolute;left:24%;top:75.2%;height:7.6%;width:42%" aria-label="거래 상세 3" href="#our-third"></a><a aria-label="내 장부" href="#my-mac" style="left:3.870967741935484%;top:17.56756756756757%;width:13.870967741935484%;height:5.896805896805897%"></a><a aria-label="우리 장부" href="#our-mac" style="left:3.870967741935484%;top:24.447174447174447%;width:13.870967741935484%;height:5.896805896805897%"></a><a aria-label="문자 붙여넣기" href="#our-paste" style="left:65.80645161290323%;top:8.230958230958231%;width:15.32258064516129%;height:5.896805896805897%"></a><a aria-label="내역 추가" href="#our-add" style="left:82.33870967741936%;top:8.230958230958231%;width:12.016129032258064%;height:5.896805896805897%"></a><a aria-label="함께 쓰기" href="#invite" style="left:3.870967741935484%;top:65.1105651105651%;width:14.032258064516128%;height:6.388206388206388%"></a></div></section><section id="invite" class=""><h2>부부 초대 · 보내기</h2><nav><a href="#accept">수락 화면</a><a href="#our">우리 장부</a></nav><div class="phone invite" role="group" aria-label="부부 초대 · 보내기" style="aspect-ratio:376/836;background-size:223.93617021276597% 111.24401913875599%;background-position:6.866952789699571% 71.27659574468085%"><a aria-label="돌아가기" href="#our" style="left:0%;top:3.588516746411483%;width:15.957446808510639%;height:7.177033492822966%"></a><a aria-label="초대받은 사람 화면" href="#accept" style="left:5.319148936170213%;top:87.4401913875598%;width:89.36170212765957%;height:7.4162679425837315%"></a></div></section><section id="accept" class=""><h2>부부 초대 · 수락</h2><nav><a href="#invite">초대 화면</a><a href="#our">우리 장부</a></nav><div class="phone invite" role="group" aria-label="부부 초대 · 수락" style="aspect-ratio:376/836;background-size:223.93617021276597% 111.24401913875599%;background-position:94.84978540772532% 71.27659574468085%"><a aria-label="돌아가기" href="#invite" style="left:0%;top:3.588516746411483%;width:15.957446808510639%;height:7.177033492822966%"></a><a aria-label="수락한 뒤의 장부" href="#our" style="left:5.319148936170213%;top:87.4401913875598%;width:89.36170212765957%;height:7.4162679425837315%"></a><a aria-label="취소" href="#my" style="left:10.638297872340425%;top:79.66507177033493%;width:78.72340425531915%;height:6.578947368421052%"></a></div></section><main id="demo"></main><script>
 // 2단계 화면 시안. 숫자와 거래는 가상이며 실제 계좌나 카메라에 연결하지 않아요.
 const root=document.getElementById('demo')
@@ -282,7 +304,7 @@ function sample(id){
  ]:[['18','아이스 라테',4500,'카페'],['17','다이어리 스티커',3000,'문구'],['15','이번 달 용돈',300000,'수입'],['12','책과 문구',72500,'생활비']]
  return rows.map(([d,t,a,c],i)=>({date:'2026-06-'+d,t,a,c,income:c==='수입',method:c==='수입'?'계좌 입금':i===3?'계좌 이체':'카드',no:i<2?'8157210'+i:'',returns:[]})).concat(payments.map(([date,t,a,no,c])=>({date,t,a,no,c,method:'카드',returns:[]})))
 }
-for(const [id,v] of Object.entries(bookData))Object.assign(v,{tx:sample(id),month:'2026-06',assets:[],budget:id==='our'?800000:200000})
+for(const [id,v] of Object.entries(bookData))Object.assign(v,{tx:sample(id),month:'2026-06',bills:[],pref:'bank',assets:[],budget:id==='our'?800000:200000})
 const moneyInput=(id,t,v)=>textfield(id,t,v,'inputmode="numeric" maxlength="14"')
 const num=id=>/^[0-9]+$/.test(get(id).replaceAll(',',''))?Number(get(id).replaceAll(',','')):NaN
 const fail=t=>{root.querySelector('#bad')?.remove();root.querySelector('.pad .bar').insertAdjacentHTML('afterend','<div class="notice msg" id="bad" role="alert">'+esc(t)+'</div>')}
@@ -303,6 +325,7 @@ function totals(s){
 }
 function monthPick(){
  const list=new Set(['2026-01','2026-02','2026-06',data.month])
+ data.bills.forEach(b=>list.add((b.out||b.expected).slice(0,7)))
  data.tx.forEach(r=>{list.add(r.date.slice(0,7));r.returns.forEach(c=>list.add(c.date.slice(0,7)))})
  return line(button('earlier',icon('back'),'ghost','aria-label="이전 달"'),'<select class="opt" aria-label="조회 월" id="month">'+[...list].sort().reverse().map(m=>'<option value="'+m+'" '+(data.month===m?'selected':'')+'>'+monthName(m)+'</option>').join('')+'</select>'+button('later',icon('next'),'ghost','aria-label="다음 달"'))
 }
@@ -318,20 +341,20 @@ function landing(){
  const hero='<div class="ticket hero">'+line('<div><div class="homeTag">'+(book==='our'?'우리 둘의':'내')+' 이번 달 잔액</div><strong>'+won(bal)+'</strong></div>','<div class="pic"></div>')+totals(s)+'</div>'
  const bud=box(line('<b>'+monthName(data.month)+' 예산</b>',pill(rate+'% 사용'))+'<div class="track"><div style="width:'+Math.min(rate,100)+'%"></div></div>'+line('<b>'+won(Math.abs(data.budget-s.net))+(data.budget>=s.net?' 남았어요':' 초과했어요')+'</b>','<span class="quiet">총 '+won(data.budget)+'</span>'))
  const recent=box(line('<b>최근 내역</b>',button('ledger','전체 보기 '+icon('next',16),'ghost'))+(s.rows.slice(0,3).map(trx).join('')||'<p>이번 달에 등록한 거래가 없어요.</p>'))
- root.innerHTML=menu+'<div class="pad landing '+book+'book" style="margin-top:12px"><div class="bar"><strong>복주머니</strong><span class="homeTag">'+(book==='my'?'나만 보기':'둘이 함께')+'</span></div>'+two(button('!my','내 장부',book==='my'?'on':''),button('!our','우리 장부',book==='our'?'on':''))+'<div style="height:11px"></div>'+button('!'+book+'-list',icon('sms')+'문자 정보 입력하기'+icon('next'),'stretch','aria-label="문자 정보 입력하기"')+hero+bud+recent+two(button('!'+book+'-add',icon('plus')+'새 기록','tone'),button('mobile',icon('phone')+'소액결제'))+'</div>'
+ root.innerHTML=menu+'<div class="pad landing '+book+'book" style="margin-top:12px"><div class="bar"><strong>복주머니</strong><span class="homeTag">'+(book==='my'?'나만 보기':'둘이 함께')+'</span></div>'+two(button('!my','내 장부',book==='my'?'on':''),button('!our','우리 장부',book==='our'?'on':''))+'<div style="height:11px"></div>'+button('!'+book+'-list',icon('sms')+'문자 정보 입력하기'+icon('next'),'stretch','aria-label="문자 정보 입력하기"')+hero+feeStrip()+bud+phoneCash(data.month)+recent+two(button('!'+book+'-add',icon('plus')+'새 기록','tone'),button('mobile',icon('phone')+'소액결제'))+'</div>'
 }
 function ledger(){
  const s=period(data.month)
  const rr=s.refunds.map(({r,c})=>card('trx-'+data.tx.indexOf(r),esc(r.t),fmt(c.date)+' 취소 · '+stamp(r.date)+' 결제',amount(c.a,'blue'),'refund'))
  const rows=filter==='back'?rr:s.rows.filter(r=>filter==='all'||(filter==='in')===!!r.income).map(trx)
  const title={all:'거래 내역',back:'결제 취소 내역',in:'수입 내역',out:'지출 내역'}[filter]
- page(title,'!'+book,tag('결제는 결제일, 취소는 취소일로 집계해요.')+monthPick()+totals(s)+line('<h3>취소 반영 후 지출</h3>','<b class="value">'+won(s.net)+'</b>')+'<small>지출에서 결제 취소액을 뺐어요.</small>'+line('<h3>'+title+' '+rows.length+'건</h3>',filter!=='all'?button('ledger','모두 보기','ghost'):'')+(rows.join('')||'<p>이번 달에 해당하는 내역이 없어요.</p>')+two(button('mobile',icon('phone')+'소액결제'),button('refund',icon('search')+'취소 연결 찾기')))
+ page(title,'!'+book,tag('결제는 결제일, 취소는 취소일로 집계해요.')+monthPick()+totals(s)+line('<h3>취소 반영 후 지출</h3>','<b class="value">'+won(s.net)+'</b>')+'<small>지출에서 결제 취소액을 뺐어요.</small>'+phoneCash(data.month)+line('<h3>'+title+' '+rows.length+'건</h3>',filter!=='all'?button('ledger','모두 보기','ghost'):'')+(rows.join('')||'<p>이번 달에 해당하는 내역이 없어요.</p>')+two(button('mobile',icon('phone')+'소액결제'),button('refund',icon('search')+'취소 연결 찾기')))
 }
 function detail(){
  const r=data.tx[current]
  const refunds=r.returns.map(c=>box(rule('취소일',stamp(c.date))+rule('취소 금액',won(c.a))+(c.note?rule('메모',esc(c.note)):'')+(c.pair?button('refund','연결 내역 보기','link'):''))).join('')
  const state=refunded(r)?(remaining(r)?'부분 취소':'전액 취소'):r.income?'입금':'결제 완료'
- page(r.income?'수입 상세':'결제 상세','showLedger',tag('기록한 장부')+box(line('<b>'+esc(r.t)+'</b>',pill(state))+'<div class="price">'+won(r.a)+'</div>'+rule(r.income?'입금일':'결제일',stamp(r.date))+rule('분류',esc(r.c))+rule('결제 수단',r.method)+(r.no?rule('승인번호',r.no):'')+(r.mobile?rule('청구 예정월',monthName(r.due))+rule('납부 상태',r.paid?'납부 확인':'청구 예정'):'')+(refunds?rule('취소 합계',won(refunded(r)))+rule('실제로 쓴 금액',won(remaining(r))):''))+refunds+(!r.income&&remaining(r)>0?action('startReturn','결제 취소 등록'):'')+(r.mobile?button('mobileList','휴대폰 청구 내역 보기','link'):'')+(current===0?button('!'+book+'-edit','수정·삭제 화면 예시','link'):'')+button('showLedger','내역으로 돌아가기','link'))
+ page(r.income?'수입 상세':'결제 상세','showLedger',tag('기록한 장부')+box(line('<b>'+esc(r.t)+'</b>',pill(state))+'<div class="price">'+won(r.a)+'</div>'+rule(r.income?'입금일':'결제일',stamp(r.date))+rule('분류',esc(r.c))+rule('결제 수단',r.method)+(r.no?rule('승인번호',r.no):'')+(r.mobile?phoneInfo(r):'')+(refunds?rule('취소 합계',won(refunded(r)))+rule('실제로 쓴 금액',won(remaining(r))):''))+refunds+(!r.income&&remaining(r)>0?action('startReturn','결제 취소 등록'):'')+(r.mobile||r.phoneFee?button('mobileList','휴대폰 청구 내역 보기','link'):'')+(current===0?button('!'+book+'-edit','수정·삭제 화면 예시','link'):'')+button('showLedger','내역으로 돌아가기','link'))
 }
 function startReturn(){
  const r=data.tx[current]
@@ -346,23 +369,124 @@ function confirmReturn(){
  r.returns.push({date,a,note:get('why')});data.month=date.slice(0,7);filter='back'
  info='취소 내역을 등록했어요. 수입에는 더하지 않았어요.';ledger()
 }
+// 사용한 돈은 거래에, 통신사 청구와 통장 출금은 청구서에 한 번씩만 기록해요.
+const byCard=r=>r.route==='card'
+const via=r=>byCard(r)?'신용카드':'통장 자동이체'
+const monthOK=m=>/^20\d\d-(0[1-9]|1[0-2])$/.test(m)
+const payoutMonth=r=>byCard(r)?minus(r.due,1):r.due
+const billFor=r=>data.bills.find(b=>b.items.includes(r))
+function phoneInfo(r){
+ const b=billFor(r)
+ let body=rule('통신요금 납부 방식',via(r))+rule('통신요금 청구월',monthName(r.due))
+ if(!b&&remaining(r)===0)return body+rule('상태','전액 취소')
+ if(byCard(r))body+=rule(b?'카드 결제일':'카드 결제 예정',b?stamp(b.date):monthName(r.due))
+ body+=b?rule('통장 출금'+(b.out?' 완료':' 예정'),stamp(b.out||b.expected)):rule('통장 출금 예정',monthName(payoutMonth(r)))
+ return body
+}
 function mobile(){
- page('휴대폰 소액결제','!'+book,tag('결제한 날에 지출을 한 번만 기록해요.')+textfield('shop','사용처','웹툰 이용권','maxlength="30"')+moneyInput('mvalue','결제 금액 (원)',9900)+'<label>분류<select id="mcat">'+labels(data.cats,'생활비')+'</select></label>'+dt('bought','결제일',data.month+'-18')+textfield('due','통신요금 청구 예정월',minus(data.month,1),'type="month" required')+action('addPhone','소액결제 등록하기')+button('mobileList','청구 내역 보기','link'))
+ page('휴대폰 소액결제','!'+book,tag('사용한 날과 통장에서 돈이 나가는 날을 따로 관리해요.')+
+ '<fieldset class="pickPay"><legend>통신요금을 어떻게 내세요?</legend><div class="two">'+[['bank','통장 자동이체'],['card','신용카드']].map(([k,t])=>'<label><input type="radio" id="route-'+k+'" name="payment" value="'+k+'" '+(data.pref===k?'checked':'')+'>'+icon(k)+' '+t+'</label>').join('')+'</div></fieldset><div id="plan"></div>'+
+ textfield('shop','사용처','웹툰 이용권','maxlength="30"')+moneyInput('mvalue','결제 금액 (원)',9900)+
+ '<label>분류<select id="mcat">'+labels(data.cats,'생활비')+'</select></label>'+dt('bought','소액결제를 쓴 날',data.month+'-18')+
+ textfield('due','통신요금 청구 예정월',minus(data.month,1),'type="month" required placeholder="2026-07"')+action('addPhone','소액결제 등록하기')+button('mobileList','청구 내역 보기','link')+button('billOnly','소액결제 없이 통신요금만 기록','stretch'))
+ const show=()=>{
+ const month=get('bought').slice(0,7),due=get('due'),card=document.getElementById('route-card').checked
+ document.getElementById('plan').innerHTML=monthOK(month)&&monthOK(due)&&month<=due?'<div class="plan">'+
+ [[month,'소액결제 사용'],...(card?[[due,'카드 결제']]:[]),[card?minus(due,1):due,'통장 출금']].map(([m,t])=>'<div><b>'+Number(m.slice(-2))+'월</b><small>'+t+'</small></div>').join(icon('next',15))+'</div>':''
+ }
+ document.getElementById('bought').oninput=()=>{if(get('bought'))document.getElementById('due').value=minus(get('bought').slice(0,7),1);show()}
+ document.getElementById('due').oninput=show
+ root.querySelectorAll('[name="payment"]').forEach(el=>el.onchange=show);show()
 }
-function mobileList(){
+function addPhone(){
+ const t=get('shop'),a=num('mvalue'),due=get('due'),date=get('bought'),route=document.getElementById('route-card').checked?'card':'bank'
+ if(!t||!Number.isSafeInteger(a)||a<=0||!validDate('bought')||!monthOK(due)||due<date.slice(0,7)||!monthOK(payoutMonth({route,due})))return fail('사용처, 금액, 결제일과 청구 예정월을 확인해 주세요.')
+ if(data.bills.some(b=>b.due===due&&b.route===route))return fail('이미 정산한 청구월이에요. 청구 예정월과 납부 방식을 확인해 주세요.')
+ data.pref=route
+ data.tx.push({t,a,date,due,route,c:get('mcat'),method:'휴대폰 소액결제',mobile:true,returns:[]})
+ data.month=date.slice(0,7);filter='all';current=data.tx.length-1;info='사용한 달에 지출 한 건을 추가했어요.';detail()
+}
+let billing,selectedBill
+function billOnly(){
+ const route=document.getElementById('route-card').checked?'card':'bank'
+ selectedBill={route,standalone:true}
+ page('통신요금만 기록','mobile',tag('소액결제가 없는 청구서를 기록해요.')+
+ box(rule('납부 방식',via(selectedBill))+moneyInput('bill','휴대폰 요금 (원)',55000)+
+ dt('billDay',byCard(selectedBill)?'통신요금 카드 결제일':'실제 통장 출금일',data.month+'-25')+
+ (byCard(selectedBill)?dt('expected','카드값 출금 예정일',minus(data.month,1)+'-15'):'')+
+ action('payBill','금액과 날짜 확인'))+button('mobileList','청구 내역 보기','link'))
+ if(byCard(selectedBill))document.getElementById('billDay').oninput=()=>{
+  if(validDate('billDay'))document.getElementById('expected').value=minus(get('billDay').slice(0,7),1)+'-15'
+ }
+}
+function mobileList(index){
  const all=data.tx.filter(r=>r.mobile)
- const pending=all.filter(r=>!r.paid&&remaining(r)>0)
- let due=pending.map(r=>r.due).sort()[0],same=pending.filter(r=>r.due===due),a=sum(same,remaining)
- page('휴대폰 청구 내역','!'+book,tag('통신요금에 포함된 소액결제를 확인해요.')+(due?box(rule('청구 예정월',monthName(due))+rule('이미 적은 소액결제',won(a))+same.map(trx).join('')+moneyInput('bill','소액결제 포함 청구서 총액 (원)',a+55000)+dt('billDay','통신요금 납부일',due+'-25')+'<p>청구서에 위 소액결제가 모두 포함된 경우에만 확인해 주세요.</p>'+action('payBill','통신요금만 계산하기')):notice('아직 납부할 소액결제가 없어요.'))+(all.length?'<h3>소액결제 전체</h3>'+all.map(trx).join(''):'')+button('mobile','다른 소액결제 등록','link'))
+ const pending=all.filter(r=>!billFor(r)&&remaining(r)>0).sort((a,b)=>a.due.localeCompare(b.due))
+ const r=pending.find(v=>v===data.tx[index])||pending[0]
+ selectedBill=r
+ const groups=pending.filter((v,i)=>pending.findIndex(x=>x.route===v.route&&x.due===v.due)===i)
+ let body=tag('청구서와 실제 출금을 차례로 확인해요.')
+ if(data.bills.length)body+='<h3>통장 출금 관리</h3>'+data.bills.map((b,i)=>box(line('<b>'+monthName(b.due)+' · '+via(b)+'</b>','<span class="tag '+(b.out?'good':'unpaid')+'">'+(b.out?'출금 완료':'출금 대기')+'</span>')+
+ (byCard(b)?rule('카드 결제일',stamp(b.date)):'')+rule('통신사 청구액',won(b.total))+rule(b.out?'실제 출금일':'출금 예정일',stamp(b.out||b.expected))+
+ (b.out&&b.amount!==b.total?rule('실제 출금 중 통신비',won(b.amount)):'')+
+ (byCard(b)?button('settle-'+i,b.out?'출금 기록 정정':'카드값 출금 확인',b.out?'link':'stretch'):'')+
+ (b.items.length?'<details><summary>포함된 소액결제 '+b.items.length+'건</summary>'+b.items.map(trx).join('')+'</details>':''))).reverse().join('')
+ if(r){
+ const same=pending.filter(v=>v.due===r.due&&v.route===r.route),a=sum(same,remaining)
+ body+='<h3>청구서 확인</h3>'
+ if(groups.length>1)body+='<label>확인할 청구서<select id="whichBill">'+groups.map(v=>'<option value="'+data.tx.indexOf(v)+'" '+(v===r?'selected':'')+'>'+monthName(v.due)+' · '+via(v)+'</option>').join('')+'</select></label>'
+ body+=box(line('<b>'+monthName(r.due)+' 청구서</b>',pill(via(r)))+rule('이미 적은 소액결제',won(a))+same.map(trx).join('')+
+ moneyInput('bill','소액결제 포함 청구서 총액 (원)',a+55000)+dt('billDay',byCard(r)?'통신요금 카드 결제일':'실제 통장 출금일',[r.due+'-25',...same.map(v=>v.date)].sort().pop(),r.due+'-01')+
+ (byCard(r)?dt('expected','카드값 출금 예정일',payoutMonth(r)+'-15',r.due+'-01'):'')+
+ '<p>위 내역이 모두 포함된 청구서인지 확인하세요. 날짜는 실제 명세서에 맞게 바꿔 주세요.</p>'+action('payBill','통신요금만 계산하기'))
+ }else if(!data.bills.length)body+=notice('아직 확인할 청구서가 없어요.')
+ const cancelled=all.filter(v=>!billFor(v)&&remaining(v)===0)
+ page('휴대폰 청구 내역','!'+book,body+(cancelled.length?'<h3>청구 전 취소</h3>'+cancelled.map(trx).join(''):'')+button('mobile','다른 소액결제 등록','link')+button('ledger','거래 내역 보기','link'))
+ const select=document.getElementById('whichBill')
+ if(select)select.onchange=()=>mobileList(+select.value)
 }
-let billing
 function bill(){
- const pending=data.tx.filter(r=>r.mobile&&!r.paid&&remaining(r)>0)
- const due=pending.map(r=>r.due).sort()[0],same=pending.filter(r=>r.due===due),a=sum(same,remaining),total=num('bill'),date=get('billDay')
- if(!validDate('billDay')||same.some(r=>date<r.date))return fail('납부일을 확인해 주세요.')
- if(!Number.isSafeInteger(total)||total<a)return fail('총액이 이미 적은 소액결제보다 작아요. 청구서를 확인해 주세요.')
- billing={same,total,a,date}
- page('납부 전 확인','mobileList',tag('소액결제는 이미 지출에 들어 있어요.')+box(rule('청구서 총액',won(total))+rule('이미 기록한 금액','−'+won(a))+rule('새로 적을 통신요금',won(total-a)))+notice('납부일에 이미 적은 통신요금이 있는지도 확인하세요.')+action('postBill','확인하고 장부에 반영'))
+ const r=selectedBill,{route}=r,due=r.standalone?get('billDay').slice(0,7):r.due,items=data.tx.filter(v=>v.mobile&&!billFor(v)&&remaining(v)>0&&v.due===due&&v.route===route)
+ const a=sum(items,remaining),total=num('bill'),date=get('billDay'),expected=byCard(r)?get('expected'):date
+ if(!validDate('billDay')||items.some(v=>date<v.date))return fail('소액결제를 쓴 날과 청구월을 확인해 주세요.')
+ if(byCard(r)&&(!validDate('expected')||expected<date))return fail('카드값 출금 예정일은 카드 결제일이나 그 이후로 골라 주세요.')
+ if(r.standalone&&items.length)return fail('이달에 같은 방식으로 낼 소액결제가 있어요. 청구 내역에서 확인해 주세요.')
+ if(data.bills.some(b=>b.due===due&&b.route===route))return fail('이번 달에 이 방식으로 기록한 청구서가 있어요. 청구 내역을 확인해 주세요.')
+ if(!Number.isSafeInteger(total)||!total||total<a)return fail('총액이 이미 적은 소액결제보다 작아요. 청구서를 확인해 주세요.')
+ billing={items,total,a,date,route,due,expected,out:byCard(r)?'':date,amount:total}
+ page('납부 전 확인','mobileList',tag(r.standalone?'휴대폰 요금만 한 번 기록해요.':'소액결제는 이미 지출에 들어 있어요.')+box(rule('청구서 총액',won(total))+rule('이미 기록한 금액','−'+won(a))+rule('새로 적을 통신요금',won(total-a)))+
+ box(rule('납부 방식',via(r))+(byCard(r)?rule('카드 결제일',stamp(date)):'')+rule(byCard(r)?'통장 출금 예정일':'통장 출금일',stamp(expected)))+
+ notice(byCard(r)?'카드 결제만 기록해요. 나중에 카드값이 빠져나가면 출금만 확인하세요.':'통장에서 빠져나간 금액은 추가 지출로 잡지 않아요.')+action('postBill','확인하고 장부에 반영'))
+}
+function postBill(){
+ if(!billing||billing.items.some(r=>!data.tx.includes(r)||billFor(r)))return mobileList()
+ const b=billing,{date,total,a}=b
+ data.bills.push(b);data.pref=b.route;billing=null
+ if(total>a)data.tx.push({date,t:'통신요금',a:total-a,c:'생활비',method:via(b),returns:[],phoneFee:true})
+ data.month=date.slice(0,7);info='통신요금 '+won(total-a)+'만 새 지출에 반영했어요.';filter='all'
+ if(byCard(b))return mobileList()
+ ledger()
+}
+function settle(i,save){
+ const b=data.bills[i]
+ if(!b||!byCard(b))return mobileList()
+ if(save){
+ const amount=num('actual')
+ if(!validDate('withdraw')||!Number.isSafeInteger(amount)||amount>b.total)return fail('출금일과 청구액 안에서 출금된 금액을 확인해 주세요.')
+ b.out=get('withdraw');b.amount=amount;data.month=b.out.slice(0,7)
+ info='출금 기록을 저장했어요. 새 지출은 0원이에요.';return mobileList()
+ }
+ page('카드값 출금 확인','mobileList',tag('통장에서 실제로 빠져나간 날을 기록해요.')+
+ box(rule('카드 결제일',stamp(b.date))+rule('통신사 청구액',won(b.total))+rule('출금 예정일',stamp(b.expected)))+
+ dt('withdraw','실제 통장 출금일',b.out||b.expected,b.date)+moneyInput('actual','카드값 중 휴대폰 요금만 (원)',b.amount)+
+ '<p>다른 카드 사용액은 빼고 적어 주세요. 취소나 할인으로 금액이 달라졌다면 명세서에 맞춰 고쳐 주세요.</p>'+notice('이미 적은 금액이라 지출 합계는 바뀌지 않아요.')+action('paidCard-'+i,b.out?'출금 기록 정정':'출금 완료로 표시'))
+}
+function phoneCash(m){
+ const done=data.bills.filter(b=>b.out.startsWith(m)),waiting=data.bills.filter(b=>!b.out&&b.expected.startsWith(m))
+ if(!done.length&&!waiting.length)return ''
+ return box(line('<b>휴대폰 요금 · 통장 출금</b>',button('mobileList','상세 보기 '+icon('next',13),'ghost'))+
+ (done.length?rule('출금 완료',won(sum(done,b=>b.amount))):'')+(waiting.length?rule('출금 예정',won(sum(waiting,b=>b.total))):'')+
+ '<small>사용할 때 기록한 돈이라 지출에 더하지 않아요.</small>')
 }
 const types=['예금','적금','주식']
 const typeIcons=['bank','cash','chart']
@@ -409,21 +533,9 @@ function finance(k){
  if(a==='createAsset'){assetType=+b;return assetForm()}
  if(a==='asset')return assetView(+b)
  }
- const actions={detail,startReturn,confirmReturn,showLedger:ledger,mobileList,bill,payBill:bill,storeAsset,
+ const actions={detail,startReturn,confirmReturn,showLedger:ledger,mobileList,payBill:bill,storeAsset,
  earlier:()=>{data.month=minus(data.month,-1);ledger()},later:()=>{data.month=minus(data.month,1);ledger()},
- addPhone:()=>{
- const t=get('shop'),a=num('mvalue'),due=get('due'),date=get('bought')
- if(!t||!Number.isSafeInteger(a)||a<=0||!validDate('bought')||!/^\d{4}-(0[1-9]|1[0-2])$/.test(due)||due<date.slice(0,7))return fail('사용처, 금액, 결제일과 청구 예정월을 확인해 주세요.')
- data.tx.push({t,a,date,due,c:get('mcat'),method:'휴대폰 소액결제',mobile:true,returns:[]})
- data.month=date.slice(0,7);filter='all';current=data.tx.length-1;info='결제한 달에 지출 한 건을 추가했어요.';detail()
- },
- postBill:()=>{
- const {date,total,a,same}=billing
- if(same.some(r=>r.paid))return mobileList()
- for(const r of same)r.paid=true
- if(total>a)data.tx.push({date,t:'통신요금',a:total-a,c:'생활비',method:'계좌 이체',returns:[]})
- data.month=date.slice(0,7);info='통신요금 '+won(total-a)+'만 새 지출에 반영했어요.';filter='all';ledger()
- },
+ addPhone,postBill,
  changeAsset:()=>assetForm(assetIndex),
  dropAsset:()=>page('자산 삭제','portfolio',round('bin')+box(rule('이름',esc(data.assets[assetIndex].title)))+two(button('portfolio','돌아가기'),button('eraseAsset','목록에서 삭제','tone'))),
  eraseAsset:()=>{data.assets.splice(assetIndex,1);portfolio()}
@@ -436,7 +548,15 @@ function finance(k){
 root.addEventListener('change',event=>{if(event.target.id==='month'){data.month=event.target.value;ledger()}})
 
 const kids=[{name:'하늘',money:[['2026-06-01','용돈',50000],['2026-06-11','햇살문구 · 공책',-3500],['2026-06-15','학교 앞 분식 · 떡볶이',-4500],['2026-06-18','동네서점 · 동화책',-12000]]},{name:'별이',money:[['2026-06-01','용돈',30000],['2026-06-13','문구점 · 색연필',-5000]]}]
-const clubs=[{name:'토요일 산책 모임',fee:20000,start:'2026-05',members:['나','민지','수현','지우'].map((n,i)=>({name:n,start:'2026-05',paid:i!==2?['2026-05','2026-06']:['2026-05']})),out:[['2026-05-20','도시락',42000],['2026-06-07','공원 매점 · 생수',8000],['2026-06-14','점심 식사',36000]]}]
+// 연습용 달력입니다. 회원별로 회비 대상 월과 실제 납부일을 나눠요.
+let asOf='2026-06-18'
+const thisMonth=()=>asOf.slice(0,7)
+const clubs=[{name:'토요일 산책 모임',fee:20000,start:'2026-04',days:{'2026-04':1},members:[
+ {name:'나',start:'2026-04',paid:{'2026-04':'2026-04-01','2026-05':'2026-05-01','2026-06':'2026-06-01'}},
+ {name:'민지',start:'2026-04',paid:{'2026-04':'2026-04-08','2026-05':'2026-05-10','2026-06':'2026-06-03'}},
+ {name:'수현',start:'2026-04',paid:{'2026-04':'2026-04-12'}},
+ {name:'지우',start:'2026-04',paid:{'2026-04':'2026-04-07','2026-05':'2026-05-05','2026-06':'2026-06-07'}}
+],out:[['2026-04-18','걷기 행사 참가비',60000],['2026-05-20','도시락',42000],['2026-06-07','공원 매점 · 생수',8000],['2026-06-14','점심 식사',36000]]}]
 let kid=0,club=0,cm='2026-06',mm='2026-06',childView=false,memberView=false,childIncome=false,gTab='summary'
 const mgBtn=(key,name,cls='')=>button('mg-'+key,name,cls)
 const mgMain=(key,name)=>action('mg-'+key,name)
@@ -448,7 +568,7 @@ const panel=(title,back,b,theme='')=>{
 const summary=(title,n,fields,ic)=>'<div class="ticket rich"><div class="line"><div><small>'+title+'</small><div class="price">'+won(n)+'</div></div><div class="seal">'+icon(ic,30)+'</div></div><div class="miniTable">'+fields.map(([t,v])=>'<div><small>'+t+'</small><b>'+won(v)+'</b></div>').join('')+'</div></div>'
 function manage(){
  childView=memberView=false
- panel('관리','', '<h3>자녀 장부</h3>'+kids.map((k,i)=>card('mg-kid'+i,esc(k.name)+'의 용돈','엄마와 공유 중',amount(sum(k.money,x=>x[2])),'cash')).join('')+mgBtn('inviteKid','＋ 자녀 연결','stretch')+'<h3>모임비 장부</h3>'+clubs.map((g,i)=>card('mg-club'+i,esc(g.name),g.members.length+'명 · 월 회비 '+won(g.fee),null,'group')).join('')+mgBtn('newGroup','＋ 모임 만들기','stretch')+'<p>연결한 장부만 함께 봐요. 개인 장부와 다른 모임의 내용은 공유하지 않아요.</p>')
+ panel('관리','', '<h3>자녀 장부</h3>'+kids.map((k,i)=>card('mg-kid'+i,esc(k.name)+'의 용돈','엄마와 공유 중',amount(sum(k.money,x=>x[2])),'cash')).join('')+mgBtn('inviteKid','＋ 자녀 연결','stretch')+'<h3>모임비 장부</h3>'+clubs.map((g,i)=>card('mg-club'+i,esc(g.name),g.members.length+'명 · 월 회비 '+won(g.fee),badge(g),'group')).join('')+mgBtn('newGroup','＋ 모임 만들기','stretch')+'<p>연결한 장부만 함께 봐요. 개인 장부와 다른 모임의 내용은 공유하지 않아요.</p>')
 }
 function child(){
  const x=kids[kid],rows=x.money.filter(m=>m[0].startsWith(cm)).sort((a,b)=>b[0].localeCompare(a[0]))
@@ -463,31 +583,113 @@ function childForm(){
  panel(childIncome?'용돈 지급 기록':'사용한 돈 적기','child',tagChild()+textfield('place',childIncome?'내용':'어디에 썼나요?',childIncome?'이번 달 용돈':'학교 앞 문구점','maxlength="28"')+moneyInput('kmoney','금액 (원)',childIncome?30000:2000)+dt('kdate','날짜',cm+'-18')+notice('아이와 엄마가 함께 보는 기록이에요.')+mgMain('saveKid','이 장부에 기록하기'),'childbook')
 }
 const tagChild=()=>'<div class="ticket"><b>'+esc(kids[kid].name)+'의 용돈</b></div>'
-const clubStats=g=>{const people=g.members.filter(m=>m.start<=mm),paid=people.filter(m=>m.paid.includes(mm)),out=g.out.filter(x=>x[0].startsWith(mm)),collected=sum(people,m=>m.paid.filter(p=>p<=mm).length*g.fee),spent=sum(g.out.filter(x=>x[0].slice(0,7)<=mm),x=>x[2]);return {people,paid,out,collected,spent}}
+const offset=(ymd,n)=>new Date(Date.parse(ymd+'T00:00:00Z')+n*86400000).toISOString().slice(0,10)
+const billDay=(g,m)=>g.days[Object.keys(g.days).sort().filter(k=>k<=m).pop()]||1
+const dueOn=(g,m)=>m+'-'+String(Math.min(billDay(g,m),Number(offset(minus(m,1)+'-01',-1).slice(-2)))).padStart(2,'0')
+function assess(g,person,m){
+ const due=dueOn(g,m),end=offset(due,6),lateOn=offset(due,7)
+ const active=m>=person.start&&m>=g.start&&m<=thisMonth()
+ const paid=active&&person.paid[m]&&person.paid[m]<=asOf?person.paid[m]:''
+ const late=active&&(paid||asOf)>=lateOn
+ return {m,due,end,lateOn,paid,late,open:late&&!paid,status:paid?'납부':late?'미납':asOf<due?'회비일 전':'기한 내'}
+}
+function historyOf(g,p){
+ const periods=[]
+ for(let m=p.start;m<=thisMonth();m=minus(m,1)){
+  const row=assess(g,p,m)
+  if(row.late)periods.unshift(row)
+ }
+ return periods
+}
+const statusText=r=>'<span class="tag '+(r.paid?'good':r.open?'unpaid':'waiting')+'">'+r.status+'</span>'
+function statsFor(g,m){
+ const people=g.members.filter(p=>p.start<=m),items=people.map(p=>assess(g,p,m))
+ const missed=items.filter(r=>r.open).length,paid=items.filter(r=>r.paid).length
+ const due=dueOn(g,m),end=offset(due,6)
+ const collectedDates=g.members.flatMap(p=>Object.values(p.paid)).filter(d=>d<=asOf&&d.slice(0,7)<=m)
+ const spentRows=g.out.filter(x=>x[0]<=asOf&&x[0].slice(0,7)<=m)
+ const collected=collectedDates.length*g.fee,spent=sum(spentRows,x=>x[2])
+ return {people,paid,missed,due,end,pending:items.length-paid-missed,collected,spent,
+  monthCash:collectedDates.filter(d=>d.startsWith(m)).length*g.fee,out:spentRows.filter(x=>x[0].startsWith(m))}
+}
+function badge(g){
+ const s=statsFor(g,thisMonth())
+ return '<span class="tag '+(s.missed?'unpaid':'good')+'">미납 '+s.missed+'명</span>'+(s.pending?'<span class="muted fine">대기 '+s.pending+'명</span>':'')
+}
+function feeStrip(){
+ return '<div class="feeStrip">'+clubs.map((g,i)=>mgBtn('jump'+i,icon('group',17)+'<span class="title">'+esc(g.name)+'</span><span class="fine">'+Number(thisMonth().slice(5))+'월</span>'+badge(g)+icon('next',14),'quick')).join('')+'</div>'
+}
+function memberRow(g,p){
+ const i=g.members.indexOf(p),r=assess(g,p,mm),past=historyOf(g,p),unpaid=past.filter(v=>v.open)
+ const feeBtn=memberView||mm>thisMonth()?'':mgBtn('toggle'+i,r.paid?'정정':'납부 기록','record')
+ return '<div class="person">'+line('<div class="middle"><b>'+esc(p.name)+'</b>'+statusText(r)+'</div>','<div class="middle">'+(r.paid?'<small>'+fmt(r.paid)+'</small>':'')+feeBtn+'</div>')+
+ '<div class="historyLinks">'+mgBtn('open'+i,unpaid.length+'회 미납 '+icon('next',13),'historyBtn'+(unpaid.length?' overdue':''))+mgBtn('late'+i,'8일째 미납 이력 '+past.length+'회 '+icon('next',13),'historyBtn')+'</div></div>'
+}
 function group(){
- const g=clubs[club],{people,paid,out,collected,spent}=clubStats(g)
- let n=paid.length*g.fee,cost=sum(out,x=>x[2])
- let b=line(pill(memberView?'모임원 화면 · 조회':'총무 화면 · 관리'),mgBtn('role',memberView?'총무 화면 보기':'모임원 화면 보기','ghost'))+
- pickMonth(mm,'group')+summary('이달까지 남은 모임비',collected-spent,[['누적 회비',collected],['누적 지출',spent]],'group')+
- '<div class="rowBtn">'+[['summary','모임 현황'],['dues','월 회비'],['spend','지출 내역']].map(([k,t])=>mgBtn(k,t,gTab===k?'on':'')).join('')+'</div>'
- let noticeText='<p>모임원 모두 회비 납부 여부와 모임비 사용처를 볼 수 있어요.</p>'
- let progress=box(line('<b>이달 납부 '+paid.length+' / '+people.length+'명</b>',pill('미납 '+(people.length-paid.length)+'명'))+'<div class="track"><div style="width:'+paid.length/Math.max(people.length,1)*100+'%"></div></div><small>1인당 월 회비 '+won(g.fee)+'</small>')
+ const g=clubs[club],{people,paid,missed,due,end,pending,collected,spent,monthCash,out}=statsFor(g,mm)
+ const cost=sum(out,x=>x[2])
+ let b=line(pill(memberView?'모임원 화면 · 조회':'총무 화면 · 관리'),mgBtn('role',memberView?'총무 화면 보기':'모임원 화면 보기','ghost'))+pickMonth(mm,'group')
+ if(gTab!=='dues')b+=summary('이달까지 남은 모임비',collected-spent,[['누적 회비',collected],['누적 지출',spent]],'group')
+ b+='<div class="rowBtn">'+[['summary','모임 현황'],['dues','월 회비'],['spend','지출 내역']].map(([k,t])=>mgBtn(k,t,gTab===k?'on':'')).join('')+'</div>'
+ const progress=box(line('<b>이달 납부 '+paid+' / '+people.length+'명</b>','<span class="tag '+(missed?'unpaid':'good')+'">미납 '+missed+'명</span>')+'<div class="track"><div style="width:'+paid/Math.max(people.length,1)*100+'%"></div></div>'+
+ line('<small>1인당 '+won(g.fee)+(pending?' · 대기 '+pending+'명':'')+'</small>',memberView?'':mgBtn('settings','회비일 설정','record'))+'<small>회비일 '+fmt(due)+' · '+fmt(end)+'까지 이력 없이 납부</small>')
  if(gTab==='summary'){
- b+=box(rule('지난달에서 넘어온 돈',won(collected-spent-n+cost))+rule('이번 달 걷은 회비',won(n))+rule('이번 달 쓴 돈',won(cost)))+progress+mgBtn('dues','누가 냈는지 보기 '+icon('next'),'stretch')
+ b+=box(rule('지난달에서 넘어온 돈',won(collected-spent-monthCash+cost))+rule('이번 달 받은 회비',won(monthCash))+rule('이번 달 쓴 돈',won(cost)))+progress+mgBtn('dues','누가 냈는지 보기 '+icon('next'),'stretch')
  }else if(gTab==='dues'){
- b+=progress+box(people.map(m=>'<div class="rule"><b>'+esc(m.name)+'</b><div class="middle">'+(paid.includes(m)?'<span class="tag good">납부</span>':'<span class="tag unpaid">미납</span>')+(memberView?'':mgBtn('toggle'+g.members.indexOf(m),paid.includes(m)?'정정':'납부 기록','action'))+'</div></div>').join('')||'<p>가입한 모임원이 없어요.</p>')
+ b+=progress+'<div class="line"><b>회원별 납부</b><small>'+stamp(asOf)+' 기준</small></div><p class="hint">횟수를 누르면 해당 월을 볼 수 있어요.</p>'+people.map(p=>memberRow(g,p)).join('')
  }else{
  b+='<h3>이달 지출 '+won(cost)+'</h3>'+box(out.slice().sort((a,b)=>b[0].localeCompare(a[0])).map(x=>'<div class="rule"><div class="wrap"><b>'+esc(x[1])+'</b><small>'+fmt(x[0])+'</small></div><b class="money">−'+won(x[2])+'</b></div>').join('')||'<p>이번 달 지출이 없어요.</p>')
  }
  if(!memberView)b+=two(mgBtn('addMember','＋ 모임원 추가','tone'),mgBtn('spendForm','＋ 지출 등록'))
- panel(esc(g.name),'index',b+noticeText,'groupbook')
+ panel(esc(g.name),'index',b+'<p>모임원 모두 납부 현황과 미납 이력을 볼 수 있어요.</p>','groupbook')
+}
+function feeHistory(idx,mode){
+ const g=clubs[club],p=g.members[idx],past=historyOf(g,p),open=past.filter(r=>r.open),showOpen=mode==='open',list=showOpen?open:past
+ let body='<div class="ticket rich">'+line('<b>'+esc(p.name)+'</b>','<small>'+stamp(asOf)+' 기준</small>')+'<div class="miniTable"><div><small>아직 안 낸 회비</small><b>'+won(open.length*g.fee)+'</b></div><div><small>늦게 낸 회비</small><b>'+(past.length-open.length)+'회</b></div></div></div>'
+ body+='<div class="rowBtn">'+mgBtn('open'+idx,open.length+'회 미납',showOpen?'on':'')+mgBtn('late'+idx,'8일째 이력 '+past.length+'회',showOpen?'':'on')+'</div>'
+ body+='<p>'+(showOpen?'기한을 넘긴 뒤 아직 내지 않은 달이에요.':'회비일을 포함해 8일째까지 미납이었던 달이에요. 나중에 낸 달도 남아요.')+'</p>'
+ body+=list.map(r=>box(line('<b>'+monthName(r.m)+'분</b>',statusText(r))+'<small>납부 기한 '+stamp(r.end)+' · '+won(g.fee)+'</small>'+line(r.paid?'<span class="in fine">'+stamp(r.paid)+' 납부</span>':'<small>'+stamp(r.lateOn)+'부터 미납</small>',mgBtn('month'+r.m,'월 회비 보기 '+icon('next',13),'record')))).join('')||notice('해당하는 달이 없어요.')
+ panel(showOpen?'현재 미납 내역':'8일째 미납 이력','dues',body+mgMain('dues','회원 목록으로'),'groupbook')
+}
+const dayField=n=>textfield('collectDay','매월 회비 걷는 날 (1~31일)',n,'type="number" min="1" max="31" step="1" required')
+const dayOk=()=>Number.isInteger(num('collectDay'))&&num('collectDay')>=1&&num('collectDay')<=31
+function firstChange(g){return asOf<dueOn(g,thisMonth())&&!g.members.some(p=>p.paid[thisMonth()])?thisMonth():minus(thisMonth(),1)}
+function settings(){
+ const g=clubs[club],m=firstChange(g),day=billDay(g,m)
+ panel('회비일 설정','goback',box(rule('모임',esc(g.name))+rule('이번 달 회비일',fmt(dueOn(g,thisMonth()))))+dayField(day)+'<p>'+monthName(m)+'분부터 적용해요. 이미 시작된 회비의 기한과 이력은 바뀌지 않아요. 없는 날짜는 그달 마지막 날로 맞춰요.</p><div id="windowExample"></div>'+mgMain('saveDay','회비일 저장')+'<h3>날짜를 바꿔 연습하기</h3>'+dt('clock','시안에서만 쓰는 기준일',asOf,asOf)+mgBtn('setClock','연습 날짜 적용','stretch')+'<p>연습 날짜는 앞으로만 이동해요. 새로고침하면 처음으로 돌아가요. 회비일 저장은 위 버튼을 사용하세요.</p>','groupbook')
+ const input=document.getElementById('collectDay')
+ input.oninput=()=>{
+ const d=dueOn({days:{[m]:num('collectDay')}},m)
+ document.getElementById('windowExample').innerHTML=dayOk()?box(rule('1일째 · 회비일',stamp(d))+rule('7일째 · 납부 기한',stamp(offset(d,6)))+rule('8일째 · 미납 이력 시작',stamp(offset(d,7)))):''
+ }
+ input.oninput()
 }
 let pendingMember=-1
+function payment(idx){
+ const g=clubs[club],p=g.members[idx],r=assess(g,p,mm)
+ pendingMember=idx
+ const pre=r.paid||asOf
+ panel('회비 납부 확인','goback',box(rule('대상 월',monthName(mm))+rule('모임원',esc(p.name))+rule('월 회비',won(g.fee))+rule('납부 기한',stamp(r.end)))+
+ dt('paidDate','실제로 낸 날짜',pre,mm+'-01')+'<div id="payHint"></div>'+mgMain('confirmFee',r.paid?'납부일 정정':'납부 완료로 표시')+(r.paid?mgBtn('undoFee','잘못 등록한 납부 취소','link'):'')+mgBtn('dues','돌아가기','link'),'groupbook')
+ const f=document.getElementById('paidDate')
+ f.max=asOf
+ f.oninput=()=>{document.getElementById('payHint').innerHTML=validDate('paidDate')?notice(f.value>=r.lateOn?'납부로 바뀌고 8일째 미납 이력은 남아요.':'기한 안에 낸 회비라 미납 이력에 남지 않아요.'):''}
+ f.oninput()
+}
+function applyPayment(undo){
+ const g=clubs[club],p=g.members[pendingMember]
+ if(!p||p.start>mm||memberView)return group()
+ if(!undo&&!validDate('paidDate'))return fail('대상 월 첫날부터 기준일까지 실제 납부일을 골라 주세요.')
+ if(undo)delete p.paid[mm];else p.paid[mm]=get('paidDate')
+ info=undo?'납부 기록을 취소했어요.':p.name+'님의 '+monthName(mm)+'분을 납부로 표시했어요.'
+ pendingMember=-1;gTab='dues';return group()
+}
 function manageAction(k){
  const g=clubs[club]
+ if(/^jump\d+$/.test(k)){club=+k.slice(4);memberView=false;gTab='dues';mm=thisMonth();return group()}
  if(k==='index')return manage()
  if(/^kid\d+$/.test(k)){kid=+k.slice(3);childView=false;cm='2026-06';return child()}
- if(/^club\d+$/.test(k)){club=+k.slice(4);memberView=false;gTab='summary';mm='2026-06';return group()}
+ if(/^club\d+$/.test(k)){club=+k.slice(4);memberView=false;gTab='summary';mm=thisMonth();return group()}
  if(k==='child')return child()
  if(k==='switchKid'){childView=!childView;return child()}
  if(k==='kidprev'||k==='kidnext'){cm=minus(cm,k==='kidprev'?-1:1);return child()}
@@ -499,44 +701,54 @@ function manageAction(k){
  if(!t||!(a>0)||!validDate('kdate'))return fail('내용, 날짜, 금액을 확인해 주세요.')
  kids[kid].money.push([date,t,childIncome?a:-a]);cm=date.slice(0,7);return child()
  }
- if(k==='newGroup')return panel('모임 만들기','index',textfield('gn','모임 이름','독서 모임','maxlength="14"')+moneyInput('fee','한 사람의 월 회비 (원)',10000)+notice('개설자가 총무가 돼요. 모임원에게는 모인 돈, 지출 내역, 월별 납부 여부를 보여줘요.')+mgMain('saveGroup','모임 만들기'),'groupbook')
+ if(k==='newGroup')return panel('모임 만들기','index',textfield('gn','모임 이름','독서 모임','maxlength="14"')+moneyInput('fee','한 사람의 월 회비 (원)',10000)+dayField(1)+notice('개설자가 총무가 돼요. 모임원에게는 모인 돈, 지출 내역, 월별 납부 여부를 보여줘요.')+mgMain('saveGroup','모임 만들기'),'groupbook')
  if(k==='saveGroup'){
  let n=get('gn'),f=num('fee')
  if(!n||!(f>0)||clubs.some(x=>x.name===n))return fail('겹치지 않는 이름과 회비를 입력해 주세요.')
- club=clubs.push({name:n,fee:f,start:'2026-06',members:[{name:'나',start:'2026-06',paid:[]}],out:[]})-1;mm='2026-06';gTab='summary';memberView=false;return group()
+ if(!dayOk())return fail('회비일은 1일부터 31일까지 숫자로 써 주세요.')
+ club=clubs.push({name:n,fee:f,start:thisMonth(),days:{[thisMonth()]:num('collectDay')},members:[{name:'나',start:thisMonth(),paid:{}}],out:[]})-1;mm=thisMonth();gTab='summary';memberView=false;return group()
  }
  if(k==='role'){memberView=!memberView;return group()}
  if(k==='goback')return group()
  if(k==='groupprev'||k==='groupnext'){
  const m=minus(mm,k==='groupprev'?-1:1)
- if(m>=g.start)mm=m;else info='모임을 시작한 달이에요.'
+ if(m>=g.start&&m<=thisMonth())mm=m;else info='모임 시작 달부터 기준일이 속한 달까지 볼 수 있어요.'
  return group()
  }
  if(['summary','dues','spend'].includes(k)){gTab=k;return group()}
+ if(/^(open|late)\d+$/.test(k))return feeHistory(+k.slice(4),k.slice(0,4))
+ if(/^month\d{4}-\d{2}$/.test(k)){mm=k.slice(5);gTab='dues';return group()}
  if(memberView)return group()
+ if(k==='settings')return settings()
+ if(k==='saveDay'){
+ const m=firstChange(g),day=num('collectDay')
+ if(!dayOk())return fail('회비일은 1일부터 31일까지 숫자로 써 주세요.')
+ if(m===thisMonth()&&day<Number(asOf.slice(-2)))return fail('이미 지난 날이에요. 오늘 이후로 골라 주세요.')
+ g.days[m]=day;info=monthName(m)+'부터 매월 '+day+'일에 회비를 걷어요.';return group()
+ }
+ if(k==='setClock'){
+ if(!validDate('clock'))return fail('현재 연습 날짜부터 선택할 수 있어요.')
+ asOf=get('clock');mm=thisMonth();gTab='dues';return group()
+ }
  if(k==='addMember')return panel('모임원 추가','goback',box(rule('모임',esc(g.name))+rule('회비 시작',monthName(mm)))+textfield('nick','모임원 별명','다온','maxlength="12"')+notice('초대를 수락한 모임원은 모임 내역과 다른 회원의 월별 납부 여부를 볼 수 있어요.')+'<p>시안에서는 초대를 보내지 않고 수락한 뒤의 화면으로 이동해요.</p>'+mgMain('memberOK','수락 후 명단에 추가'),'groupbook')
  if(k==='memberOK'){
  let n=get('nick');if(!n||g.members.some(m=>m.name===n))return fail('겹치지 않는 별명을 적어 주세요.')
- g.members.push({name:n,start:mm,paid:[]});gTab='dues';return group()
+ g.members.push({name:n,start:mm,paid:{}});gTab='dues';return group()
  }
- if(/^toggle\d+$/.test(k)){
- pendingMember=+k.slice(6);const m=g.members[pendingMember],paid=m.paid.includes(mm)
- return panel('회비 납부 확인','goback',box(rule('대상 월',monthName(mm))+rule('모임원',esc(m.name))+rule('월 회비',won(g.fee)))+notice(paid?'이달 납부 기록을 취소하면 모인 금액에서 빠져요.':'납부를 기록하면 이달 회비와 잔액에 한 번만 더해요.')+mgMain('confirmFee',paid?'미납으로 정정':'납부 완료로 표시'),'groupbook')
- }
- if(k==='confirmFee'){
- const m=g.members[pendingMember];if(!m||mm<m.start)return group()
- m.paid=m.paid.includes(mm)?m.paid.filter(d=>d!==mm):[...m.paid,mm];pendingMember=-1;gTab='dues';return group()
- }
- if(k==='spendForm')return panel('모임비 지출','goback',textfield('purpose','사용처와 내용','카페 · 모임 음료','maxlength="36"')+moneyInput('gcost','지출 금액 (원)',8000)+dt('gdate','사용한 날',mm+'-18',g.start+'-01')+notice('이 모임에 참여한 모든 회원에게 보여요.')+mgMain('spendOK','지출 등록하기'),'groupbook')
+ if(/^toggle\d+$/.test(k))return payment(+k.slice(6))
+ if(k==='confirmFee'||k==='undoFee')return applyPayment(k==='undoFee')
+ if(k==='spendForm')return panel('모임비 지출','goback',textfield('purpose','사용처와 내용','카페 · 모임 음료','maxlength="36"')+moneyInput('gcost','지출 금액 (원)',8000)+dt('gdate','사용한 날',mm===thisMonth()?asOf:mm+'-18',g.start+'-01')+notice('이 모임에 참여한 모든 회원에게 보여요.')+mgMain('spendOK','지출 등록하기'),'groupbook')
  if(k==='spendOK'){
  let a=num('gcost'),t=get('purpose'),d=get('gdate')
- if(!t||!(a>0)||!validDate('gdate'))return fail('사용처, 금액, 사용한 날을 확인해 주세요.')
+ if(!t||!(a>0)||!validDate('gdate')||d>asOf)return fail('사용처, 금액, 사용한 날을 확인해 주세요.')
  g.out.push([d,t,a]);mm=d.slice(0,7);gTab='spend';return group()
  }
 }
 
 shapes.group='M9 11a4 4 0 1 0 0-8 4 4 0 1 0 0 8M2 21v-2a7 6 0 0 1 14 0v2M16 4a3.5 3.5 0 1 1 0 7M18 14q4 1 4 7'
 function launch(k){
+ if(k==='billOnly')return billOnly()
+ if(/^(settle|paidCard)-\d+$/.test(k))return settle(Number(k.split('-')[1]),k.startsWith('paidCard-'))
  if(k.startsWith('mg-'))return manageAction(k.slice(3))
  if(/^(trx-|filter-|asset|createAsset)/.test(k)||['ledger','showLedger','showBack','dashboard','detail','startReturn','confirmReturn','earlier','later','mobileList','addPhone','payBill','postBill','storeAsset','changeAsset','dropAsset','eraseAsset'].includes(k))return finance(k)
  if(k==='list'){selected=[];queue=[];picking=false;return list()}
